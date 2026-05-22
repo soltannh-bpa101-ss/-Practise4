@@ -1,9 +1,9 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
 
-namespace WebApplication9.ViewModels
+namespace WebApplication9.Areas.Admin.ViewModels.Products
     {
-        public class ProductCreateVM
+    public class CreateProductVM
         {
             [Required(ErrorMessage = "Məhsulun adı mütləq yazılmalıdır.")]
             [MaxLength(100, ErrorMessage = "Ad maksimum 100 simvol ola bilər.")]

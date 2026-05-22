@@ -17,13 +17,13 @@ namespace WebApplication9.Models
         [MaxLength(100)]
         public string Description { get; set; }
 
-        [Required]
+        
         [MaxLength(255)]
         public string? ImageUrl { get; set; }
         [NotMapped]
         public IFormFile ImageFile { get; set; }
 
-        public List <Review> Reviews { get; set; }
+        public List <Review>? Reviews { get; set; }
 
     }
 }

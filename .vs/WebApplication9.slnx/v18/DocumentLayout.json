@@ -3,80 +3,144 @@
   "WorkspaceRootPath": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260521082403_Saas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication9\\Migrations\\20260521082403_Saas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\viewmodels\\account\\registervm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\webapplication9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\webapplication9.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\viewmodels\\account\\loginvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\viewmodels\\createproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\viewmodels\\createproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\utilities\\image\\fileupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\utilities\\image\\fileupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260522091344_SALAM123.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication9\\Migrations\\20260522091344_SALAM123.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\dal\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\review\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\review\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\controllers\\reviewcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\review\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\review\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\viewmodels\\reviews\\createreviewvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\viewmodels\\reviews\\createreviewvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\ScaffoldingReadMe.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication9\\ScaffoldingReadMe.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260522081115_SALAM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:WebApplication9\\Migrations\\20260522081115_SALAM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{DB4D7669-1B57-40A0-8430-5F5A155A7A95}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\product\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\product\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\viewmodels\\products\\createproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\viewmodels\\products\\createproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\utilities\\image\\fileupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\utilities\\image\\fileupload.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\migrations\\20260521082403_saas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\migrations\\20260521082403_saas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|c:\\users\\sasa123\\source\\repos\\webapplication9\\webapplication9\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{21DDD662-F826-A7DE-33E3-E2685FEA6CB9}|WebApplication9\\WebApplication9.csproj|solutionrelative:webapplication9\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -86,108 +150,134 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 7,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "WebApplication9\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "WebApplication9\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T08:36:15.693Z",
+              "DocumentIndex": 6,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebApplication9\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T09:20:25.118Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "20260521082403_Saas.cs",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260521082403_Saas.cs",
-              "RelativeDocumentMoniker": "WebApplication9\\Migrations\\20260521082403_Saas.cs",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260521082403_Saas.cs",
-              "RelativeToolTip": "WebApplication9\\Migrations\\20260521082403_Saas.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T08:24:03.512Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "WebApplication9",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\WebApplication9.csproj",
-              "RelativeDocumentMoniker": "WebApplication9\\WebApplication9.csproj",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\WebApplication9.csproj",
-              "RelativeToolTip": "WebApplication9\\WebApplication9.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-05-21T08:23:35.667Z",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "WebApplication9\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T09:07:06.979Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CreateProduct.cs",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\ViewModels\\CreateProduct.cs",
-              "RelativeDocumentMoniker": "WebApplication9\\ViewModels\\CreateProduct.cs",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\ViewModels\\CreateProduct.cs",
-              "RelativeToolTip": "WebApplication9\\ViewModels\\CreateProduct.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAuwBoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T08:09:56.039Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "FileUpload.cs",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Utilities\\Image\\FileUpload.cs",
-              "RelativeDocumentMoniker": "WebApplication9\\Utilities\\Image\\FileUpload.cs",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Utilities\\Image\\FileUpload.cs",
-              "RelativeToolTip": "WebApplication9\\Utilities\\Image\\FileUpload.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T07:48:52.183Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\appsettings.json",
-              "RelativeDocumentMoniker": "WebApplication9\\appsettings.json",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\appsettings.json",
-              "RelativeToolTip": "WebApplication9\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-05-21T07:35:36.428Z",
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "WebApplication9\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAAAE8AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T09:06:47.14Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "WebApplication9\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "WebApplication9\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAACcAAAAAAAAAAAAUwDoAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-21T06:44:04.346Z",
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "WebApplication9\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T09:04:43.084Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 2,
+              "Title": "RegisterVM.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\ViewModels\\Account\\RegisterVM.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\ViewModels\\Account\\RegisterVM.cs",
+              "RelativeToolTip": "WebApplication9\\ViewModels\\Account\\RegisterVM.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCQAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T09:01:16.173Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginVM.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\ViewModels\\Account\\LoginVM.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\ViewModels\\Account\\LoginVM.cs",
+              "RelativeToolTip": "WebApplication9\\ViewModels\\Account\\LoginVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T09:01:03.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\AppUser.cs",
+              "RelativeToolTip": "WebApplication9\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:56:42.298Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAGUAAAAAAAAAAAD4v3gAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T06:51:58.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260522091344_SALAM123.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260522091344_SALAM123.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Migrations\\20260522091344_SALAM123.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260522091344_SALAM123.cs",
+              "RelativeToolTip": "WebApplication9\\Migrations\\20260522091344_SALAM123.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T09:13:44.766Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "AppDbContext.cs",
               "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\DAL\\AppDbContext.cs",
               "RelativeDocumentMoniker": "WebApplication9\\DAL\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\DAL\\AppDbContext.cs",
               "RelativeToolTip": "WebApplication9\\DAL\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-05-21T07:31:13.487Z",
               "EditorCaption": ""
@@ -195,45 +285,110 @@
             {
               "$type": "Document",
               "DocumentIndex": 11,
-              "Title": "Review.cs",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\Review.cs",
-              "RelativeDocumentMoniker": "WebApplication9\\Models\\Review.cs",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\Review.cs",
-              "RelativeToolTip": "WebApplication9\\Models\\Review.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Review\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\Review\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Review\\Index.cshtml",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\Review\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAACsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T08:46:48.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Program.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Program.cs",
+              "RelativeToolTip": "WebApplication9\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAABkAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T07:10:02.754Z",
+              "WhenOpened": "2026-05-21T06:48:49.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Review\\Add.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\Review\\Add.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Review\\Add.cshtml",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\Review\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T08:49:34.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CreateReviewVM.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\ViewModels\\Reviews\\CreateReviewVM.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\ViewModels\\Reviews\\CreateReviewVM.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\ViewModels\\Reviews\\CreateReviewVM.cs",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\ViewModels\\Reviews\\CreateReviewVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T08:43:43.802Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 12,
-              "Title": "BaseEntity.cs",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\BaseEntity.cs",
-              "RelativeDocumentMoniker": "WebApplication9\\Models\\BaseEntity.cs",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\BaseEntity.cs",
-              "RelativeToolTip": "WebApplication9\\Models\\BaseEntity.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Title": "ReviewController.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Controllers\\ReviewController.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Controllers\\ReviewController.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Controllers\\ReviewController.cs",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Controllers\\ReviewController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAkwAgAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T07:03:29.262Z",
+              "WhenOpened": "2026-05-22T08:17:12.273Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\Product.cs",
-              "RelativeDocumentMoniker": "WebApplication9\\Models\\Product.cs",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\Product.cs",
-              "RelativeToolTip": "WebApplication9\\Models\\Product.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAoAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 17,
+              "Title": "20260522081115_SALAM.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260522081115_SALAM.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Migrations\\20260522081115_SALAM.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260522081115_SALAM.cs",
+              "RelativeToolTip": "WebApplication9\\Migrations\\20260522081115_SALAM.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T07:03:14.674Z",
+              "WhenOpened": "2026-05-22T08:11:15.255Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 22,
+              "Title": "CreateProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\ViewModels\\Products\\CreateProductVM.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\ViewModels\\Products\\CreateProductVM.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\ViewModels\\Products\\CreateProductVM.cs",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\ViewModels\\Products\\CreateProductVM.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAywBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T07:54:08.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Product\\Add.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\Product\\Add.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Product\\Add.cshtml",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\Product\\Add.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAB4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T07:42:34.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
               "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\Dashboard\\Index.cshtml",
@@ -246,33 +401,167 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "_AdminLayout.cshtml",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\Shared\\_AdminLayout.cshtml",
-              "ViewState": "AgIAAFkBAAAAAAAAAAAAAKMBAABIAAAAAAAAAA==",
+              "DocumentIndex": 18,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\Product\\Update.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB4AAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-21T06:51:58.547Z",
+              "WhenOpened": "2026-05-22T07:41:57.215Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Program.cs",
-              "RelativeDocumentMoniker": "WebApplication9\\Program.cs",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Program.cs",
-              "RelativeToolTip": "WebApplication9\\Program.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T06:30:27.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAALAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-21T06:48:49.129Z",
+              "WhenOpened": "2026-05-22T06:29:48.42Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 24,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication9\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:36:15.693Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\Product.cs",
+              "RelativeToolTip": "WebApplication9\\Models\\Product.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:03:14.674Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "FileUpload.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Utilities\\Image\\FileUpload.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Utilities\\Image\\FileUpload.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Utilities\\Image\\FileUpload.cs",
+              "RelativeToolTip": "WebApplication9\\Utilities\\Image\\FileUpload.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:48:52.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T06:52:20.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\Review.cs",
+              "RelativeToolTip": "WebApplication9\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:10:02.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260521082403_Saas.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260521082403_Saas.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Migrations\\20260521082403_Saas.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Migrations\\20260521082403_Saas.cs",
+              "RelativeToolTip": "WebApplication9\\Migrations\\20260521082403_Saas.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T08:24:03.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication9\\appsettings.json",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\appsettings.json",
+              "RelativeToolTip": "WebApplication9\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-21T07:35:36.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "WebApplication9\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "WebApplication9\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAUwDoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T06:44:04.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "WebApplication9\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "WebApplication9\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-21T07:03:29.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
               "Title": "_ViewStart.cshtml",
               "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\_ViewStart.cshtml",
               "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\_ViewStart.cshtml",
@@ -285,20 +574,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Views\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Views\\_ViewImports.cshtml",
-              "RelativeToolTip": "WebApplication9\\Areas\\Admin\\Views\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-05-21T06:52:20.839Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 32,
               "Title": "DashboardController.cs",
               "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Areas\\Admin\\Controllers\\DashboardController.cs",
               "RelativeDocumentMoniker": "WebApplication9\\Areas\\Admin\\Controllers\\DashboardController.cs",
@@ -311,7 +587,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 33,
               "Title": "ScaffoldingReadMe.txt",
               "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\ScaffoldingReadMe.txt",
               "RelativeDocumentMoniker": "WebApplication9\\ScaffoldingReadMe.txt",
@@ -324,7 +600,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 34,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\sasa123\\source\\repos\\WebApplication9\\WebApplication9\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "WebApplication9\\Views\\Shared\\_Layout.cshtml",
